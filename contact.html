@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | MindGrowth</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                Mind<span>Growth</span>
+            </a>
+
+            <nav>
+                <ul class="nav-links" id="navLinks">
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">About</a>
+                    </li>
+
+                    <li>
+                        <a href="services.html">Services</a>
+                    </li>
+
+                    <li>
+                        <a href="faq.html">FAQ</a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html" class="active">Contact Us</a>
+                    </li>
+
+                </ul>
+            </nav>
+
+            <button class="menu-btn" id="menuBtn">
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= PAGE HERO ================= -->
+
+    <section class="page-hero">
+
+        <div class="container">
+
+            <span>GET IN TOUCH</span>
+
+            <h1>
+                Contact <span>MindGrowth</span>
+            </h1>
+
+            <p>
+                Have a question, suggestion or need a book recommendation?
+                We'd love to hear from you.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT SECTION ================= -->
+
+    <section class="contact-section">
+
+        <div class="container contact-grid">
+
+
+            <!-- ================= CONTACT INFO ================= -->
+
+            <div class="contact-info">
+
+                <span class="section-label">
+                    CONTACT INFORMATION
+                </span>
+
+                <h2>
+                    Let's Start A
+                    <span>Conversation.</span>
+                </h2>
+
+                <p>
+                    Whether you need help choosing a book or simply
+                    want to share your thoughts, feel free to contact us.
+                </p>
+
+
+                <!-- Email -->
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        ✉
+                    </div>
+
+                    <div>
+                        <h3>
+                            Email
+                        </h3>
+
+                        <p>
+                            info@mindgrowth.com
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- Phone -->
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        ☎
+                    </div>
+
+                    <div>
+                        <h3>
+                            Phone
+                        </h3>
+
+                        <p>
+                            +91 98765 43210
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- Location -->
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        📍
+                    </div>
+
+                    <div>
+                        <h3>
+                            Location
+                        </h3>
+
+                        <p>
+                            New Delhi, India
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- Working Hours -->
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        🕒
+                    </div>
+
+                    <div>
+                        <h3>
+                            Working Hours
+                        </h3>
+
+                        <p>
+                            Monday - Saturday
+                            <br>
+                            10:00 AM - 6:00 PM
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= CONTACT FORM ================= -->
+
+            <div class="contact-form-box">
+
+                <div class="form-heading">
+
+                    <h2>
+                        Send Us A Message
+                    </h2>
+
+                    <p>
+                        Fill out the form below and we'll get back to you.
+                    </p>
+
+                </div>
+
+
+                <form id="contactForm">
+
+
+                    <!-- Name -->
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your name"
+                        >
+
+                        <small class="error-message" id="nameError"></small>
+
+                    </div>
+
+
+                    <!-- Email -->
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                        >
+
+                        <small class="error-message" id="emailError"></small>
+
+                    </div>
+
+
+                    <!-- Subject -->
+
+                    <div class="form-group">
+
+                        <label for="subject">
+                            Subject
+                        </label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="What is your message about?"
+                        >
+
+                        <small class="error-message" id="subjectError"></small>
+
+                    </div>
+
+
+                    <!-- Message -->
+
+                    <div class="form-group">
+
+                        <label for="message">
+                            Message
+                        </label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="6"
+                            placeholder="Write your message..."
+                        ></textarea>
+
+                        <small class="error-message" id="messageError"></small>
+
+                    </div>
+
+
+                    <!-- Submit -->
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary submit-btn"
+                    >
+                        Send Message
+                    </button>
+
+
+                    <!-- Success -->
+
+                    <div
+                        class="success-message"
+                        id="successMessage"
+                    >
+                        ✓ Your message has been sent successfully!
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= LOCATION ================= -->
+
+    <section class="location-section">
+
+        <div class="container">
+
+            <div class="location-box">
+
+                <div class="location-content">
+
+                    <span>
+                        VISIT US
+                    </span>
+
+                    <h2>
+                        MindGrowth
+                    </h2>
+
+                    <p>
+                        New Delhi, India
+                    </p>
+
+                    <p>
+                        We believe every journey of growth starts
+                        with a single step.
+                    </p>
+
+                </div>
+
+
+                <div class="location-map">
+
+                    <div class="map-pin">
+                        📍
+                    </div>
+
+                    <strong>
+                        New Delhi
+                    </strong>
+
+                    <span>
+                        India
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CTA ================= -->
+
+    <section class="cta">
+
+        <div class="container cta-content">
+
+            <div>
+
+                <span>
+                    KEEP LEARNING
+                </span>
+
+                <h2>
+                    Your Growth Journey Starts Today.
+                </h2>
+
+                <p>
+                    Discover your next book and take one more step
+                    toward becoming your best self.
+                </p>
+
+            </div>
+
+            <a href="services.html" class="btn btn-light">
+                Explore Books
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-about">
+
+                <h2>
+                    Mind<span>Growth</span>
+                </h2>
+
+                <p>
+                    Helping you discover knowledge, build better
+                    habits and create a better life through
+                    self-help books.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>
+                    Quick Links
+                </h3>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="services.html">
+                    Services
+                </a>
+
+                <a href="faq.html">
+                    FAQ
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>
+                    Contact
+                </h3>
+
+                <p>
+                    📧 info@mindgrowth.com
+                </p>
+
+                <p>
+                    📞 +91 98765 43210
+                </p>
+
+                <p>
+                    📍 New Delhi, India
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            <p>
+                © 2026 MindGrowth. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
